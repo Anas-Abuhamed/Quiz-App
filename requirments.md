@@ -1,0 +1,26 @@
+# Quiz App – Technical Requirements
+
+- The app shall be a single-page application (SPA) built with vanilla JavaScript (ES6) using object-oriented programming (OOP) principles.
+- ## Folder Structure
+  - `index.html` - the main structure of the app (entry point)
+  - `style.css` - the css style of the app
+  - `script.js` - the logic added to the app
+- The app shall display all quiz questions on the screen at once.
+- The app shall include at least 10 questions, a mix of multiple-choice and true/false.
+- Each question shall allow only one selected answer.
+- The app shall include a **Reset** button to clear all selected answers and remove saved progress from localStorage.
+- The app shall include a **Submit** button to finish the quiz and calculate the score.
+- Upon submission, the app shall display:
+  - Score in the format `Score: X/Y`
+  - Pass or fail feedback (pass if ≥ 70% correct)
+- The app shall temporarily save selected answers in localStorage during an active attempt.
+- If the page is refreshed **before submitting**, previously selected answers shall be restored.
+- If the page is refreshed **after submitting**, the quiz shall start fresh with empty answers.
+- The app shall implement OOP with:
+  - A base `Question` class for question properties and methods
+  - `MultipleChoiceQuestion` and `TrueFalseQuestion` subclasses extending `Question`
+  - A `Quiz` class to manage the list of questions, rendering, scoring, and persistence
+- The app shall render all questions and results using DOM manipulation.
+- The app shall use localStorage to persist and retrieve quiz progress.
+- The app shall provide a clean and readable UI with proper spacing, labels, and buttons.
+- The app shall be responsive and work on modern browsers, including desktop and mobile devices.
